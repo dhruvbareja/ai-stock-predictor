@@ -1,0 +1,13 @@
+# Environments
+venv/
+__pycache__/
+
+# Mac OS files
+.DS_Store
+
+# Large Data Files (Prevents GitHub from crashing)
+*.csv
+news_data/
+
+# (Optional) If your models/ folder is over 100MB, uncomment the line below
+# models/
